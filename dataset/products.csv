@@ -1,0 +1,41 @@
+product_id,name,category,price,stock
+P001,Keyboard Mechanical,Electronics,450000,20
+P002,Mouse Wireless,Electronics,150000,35
+P003,Monitor 24 Inch,Electronics,1800000,10
+P004,Headset Gaming,Electronics,350000,15
+P005,Webcam HD,Electronics,275000,12
+P006,USB Hub,Accessories,100000,40
+P007,Microphone Condenser,Audio,750000,8
+P008,Laptop Stand,Accessories,200000,25
+P009,SSD 1TB,Storage,950000,18
+P010,Mechanical Keycap,Accessories,125000,30
+P011,Mouse Pad XL,Accessories,85000,50
+P012,HDMI Cable 2M,Accessories,65000,60
+P013,Flashdisk 64GB,Storage,95000,45
+P014,External HDD 2TB,Storage,1100000,14
+P015,Speaker Bluetooth,Audio,320000,22
+P016,Earphone Wired,Audio,75000,55
+P017,Soundbar Mini,Audio,600000,9
+P018,Router WiFi 6,Networking,700000,16
+P019,LAN Cable 10M,Networking,55000,70
+P020,Network Switch 8 Port,Networking,260000,11
+P021,Webcam Full HD,Electronics,150000,18
+P022,Gaming Mouse,Electronics,275000,26
+P023,Tablet 10 Inch,Electronics,2500000,7
+P024,Smartwatch Basic,Electronics,850000,13
+P025,Power Bank 20000mAh,Accessories,300000,33
+P026,Phone Holder,Accessories,45000,80
+P027,Cooling Pad,Accessories,200000,19
+P028,Laptop Sleeve 14 Inch,Accessories,120000,28
+P029,Memory Card 128GB,Storage,175000,38
+P030,NVMe SSD 512GB,Storage,625000,21
+P031,Webcam Cover,Accessories,15000,120
+P032,Printer Inkjet,Electronics,1450000,6
+P033,Scanner Portable,Electronics,1250000,5
+P034,Graphics Tablet,Electronics,900000,9
+P035,Docking Station,Accessories,1350000,8
+P036,Wireless Charger,Accessories,225000,24
+P037,Monitor 27 Inch,Electronics,2200000,6
+P038,Ring Light,Accessories,180000,17
+P039,Audio Interface,Audio,1500000,4
+P040,Studio Headphone,Audio,1050000,7
